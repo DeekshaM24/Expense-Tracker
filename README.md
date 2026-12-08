@@ -1,16 +1,86 @@
-# React + Vite
+# Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A client-side app for recording and analysing personal expenses. No backend or account needed; data stays in your browser.
 
-Currently, two official plugins are available:
+## Features
+- Add expenses with amount, category, date and an optional note, with validation
+- Table sorted by newest date, with delete confirmation
+- Add, rename, recolour and delete categories, reassigning expenses when needed
+- Data saved to localStorage with debounced writes
+- Current month's total with % change from last month
+- Category donut chart and 6-month trend chart
+- CSV export of all expenses
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React 18
+- Vite
+- Recharts
+- Plain CSS
 
-## React Compiler
+## Getting Started
+Requires Node.js 18 or newer.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/DeekshaM24/Expense-Tracker.git
+cd Expense-Tracker
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Then open the local address shown in the terminal. To create a production build, run `npm run build`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Project Structure
+```
+Expense-Tracker/
+├── index.html
+├── package.json
+├── vite.config.js
+├── README.md
+├── .gitignore
+└── src/
+    ├── main.jsx                 # Entry point
+    ├── App.jsx                  # App layout
+    ├── App.css                  # Styles
+    ├── constants.js             # Default categories and limits
+    ├── analytics.js             # Monthly calculations
+    ├── exportCsv.js             # CSV download
+    ├── useLocalStorage.js       # Debounced persistence hook
+    ├── useExpenseData.js        # Expense and category actions
+    └── components/
+        ├── Navbar.jsx           # Top navigation bar
+        ├── EmptyState.jsx       # Message when there are no expenses
+        ├── ExpenseForm.jsx      # Add expense modal
+        ├── ExpenseTable.jsx     # Expense list and delete
+        ├── CategoryManager.jsx  # Add, edit and delete categories
+        ├── CategoryTag.jsx      # Coloured category label
+        └── Analytics.jsx        # Summary, charts and export button
+```
+
+## Data Storage
+Data is saved in localStorage under two keys:
+
+| Key | Shape |
+|---|---|
+| `expenses` | `{ id, amount, category, date, note }` |
+| `categories` | `{ id, name, color }` |
+
+Each expense's `category` holds a category `id`.
+
+## Known Limitations
+- Saved expenses can't be edited
+- No sync between devices or open tabs
+- No currency symbol
+
+---
+
+### 👩‍💻 Project By
+
+**Deeksha M**
+
+**Frontend Developer | UI/UX Designer | Product Designer | Aspiring Software Engineer**
+
+This project was designed and developed as part of my frontend development and UI/UX design practice.
+
+GitHub: [@DeekshaM24](https://github.com/DeekshaM24)
+
+---
