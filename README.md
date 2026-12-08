@@ -81,6 +81,7 @@ Each expense's `category` holds a category `id`.
 
 This project was designed and developed as part of my frontend development and UI/UX design practice.
 
-GitHub: [@DeekshaM24](https://github.com/DeekshaM24)
+- **GitHub:** Visit My GitHub Profile --> https://github.com/DeekshaM24
+- **LinkedIn:** Connect with Me --> www.linkedin.com/in/deeksha-m-a43351343
 
 ---
