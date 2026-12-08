@@ -79,6 +79,9 @@ Each expense's `category` holds a category `id`.
 
 **Frontend Developer | UI/UX Designer | Product Designer | Aspiring Software Engineer**
 
+- **GitHub:** Visit My GitHub Profile --> https://github.com/DeekshaM24
+- **LinkedIn:** Connect with Me --> www.linkedin.com/in/deeksha-m-a43351343
+
 This project was designed and developed as part of my frontend development and UI/UX design practice.
 
 - **GitHub:** Visit My GitHub Profile --> https://github.com/DeekshaM24
